@@ -1,0 +1,5 @@
+version: 1
+interface:
+  display_name: "家装信息维护"
+  short_description: "按月维护 Inbox 信息，支持录入、更新与本地关联联想。"
+  default_prompt: "请先识别信息类型并结构化录入到 00-Inbox/YYYY-MM。当前优先支持视频链接，要求 URL 去重更新，并输出关联 Inbox 及需求/方案优化建议。编辑文案时，除品牌名、路径、URL、命令参数外，字段名与描述统一使用中文，并遵循 references/去大模型味写作规范.md。新增前先检查目标文件与同目录是否已有同义内容，优先合并，避免重复。"
