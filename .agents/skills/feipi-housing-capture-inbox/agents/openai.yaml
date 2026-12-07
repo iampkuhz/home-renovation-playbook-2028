@@ -1,0 +1,5 @@
+version: 11
+interface:
+  display_name: "住宅与装修收件"
+  short_description: "记录住宅装修素材，自动提取图文与视频证据，更新摘要关键词并查找旧记录。"
+  default_prompt: "使用 $feipi-housing-capture-inbox 处理这条输入。先分流收件、查找和重试；收件保留原话并自动提取链接。装修素材加载本 skill 的装修摘要策略，再复用视频/图文 skill 的通用取证与覆盖复核，完成编号证据草稿后使用 finalize 构建、复核及同条记录导入；失败最多修复一次，交付 delivery_manifest 中的逐张配图、说明和完整摘要，Telegram 后台发送本版确认码，待用户确认后才同步到私有 NAS，父子任务传递完整清单，追问先读 receipt，不以内部历史冒称已发送或后台运行；不把装修策略写入通用 skill 或 OpenClaw。视频只截首帧，AI根据全部字幕选择0至5个额外帧并提交字幕依据和理由；实际读图后按frame-retention.md逐张复核，调用review-frames登记保留或排除决定，数量少也不能自动保留；采用日期和中文标题命名，过程材料进入Git忽略的.local/housing/。不下载完整原视频，不修改正式目录，不执行 Git 提交或推送。"

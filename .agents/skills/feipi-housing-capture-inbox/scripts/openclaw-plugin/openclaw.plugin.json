@@ -1,0 +1,17 @@
+{
+  "id": "feipi-housing-inbox",
+  "name": "住宅装修 Telegram 收件",
+  "version": "1.0.0",
+  "description": "先保存原话并回执，再独立提取与总结",
+  "activation": {"onStartup": true},
+  "configSchema": {
+    "type": "object",
+    "additionalProperties": false,
+    "properties": {
+      "libraryRoot": {"type": "string", "minLength": 1},
+      "skillRoot": {"type": "string", "minLength": 1},
+      "allowedSenderIds": {"type": "array", "items": {"type": "string", "pattern": "^[0-9]+$"}}
+    },
+    "required": ["libraryRoot", "allowedSenderIds"]
+  }
+}

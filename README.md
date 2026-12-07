@@ -23,3 +23,7 @@
 
 - 配置 Home Assistant，并可在苹果“家庭”中使用。
 - 配置 Home Assistant，并支持 Nest 设备管理。
+
+## Telegram 装修收件
+
+OpenClaw 的安装、审稿和私有 NAS 同步见 [Telegram 装修收件](99-System/OpenClaw-Telegram.md)。
